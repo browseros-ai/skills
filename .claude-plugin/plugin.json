@@ -1,0 +1,30 @@
+{
+  "name": "browseros",
+  "description": "Control a real browser from any AI coding agent. Open pages, click elements, fill forms, take screenshots, extract content — 54 browser automation commands via browseros-cli.",
+  "version": "0.1.0",
+  "author": {
+    "name": "BrowserOS",
+    "email": "support@browseros.com"
+  },
+  "homepage": "https://browseros.com",
+  "repository": "https://github.com/browseros-ai/skills",
+  "license": "AGPL-3.0",
+  "keywords": [
+    "browser",
+    "automation",
+    "web",
+    "scraping",
+    "testing",
+    "screenshot",
+    "browseros",
+    "chromium",
+    "click",
+    "navigate",
+    "form",
+    "agent",
+    "mcp"
+  ],
+  "skills": [
+    "./skills/browseros/SKILL.md"
+  ]
+}
