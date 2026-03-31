@@ -27,8 +27,7 @@ Control a real Chromium browser via `browseros-cli`. Run commands via Bash. Use 
 browseros-cli --version
 
 # If not installed:
-curl -fsSL https://cdn.browseros.com/cli/install.sh | bash    # macOS/Linux
-# irm https://cdn.browseros.com/cli/install.ps1 | iex         # Windows
+npm install -g browseros-cli
 
 # If BrowserOS app is not installed:
 browseros-cli install
@@ -131,3 +130,4 @@ browseros-cli eval "document.querySelectorAll('.error').length"
 - [BrowserOS](https://browseros.com)
 - [CLI Source](https://github.com/browseros-ai/BrowserOS/tree/main/packages/browseros-agent/apps/cli)
 - [MCP Setup Guide](https://docs.browseros.com/features/use-with-claude-code)
+- [Skills Repository](https://github.com/browseros-ai/skills)

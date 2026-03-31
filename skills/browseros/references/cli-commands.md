@@ -157,9 +157,9 @@ Server URL resolution: `--server` flag → `BROWSEROS_URL` env → `~/.browseros
 ## Installation
 
 ```bash
-# macOS / Linux
-curl -fsSL https://cdn.browseros.com/cli/install.sh | bash
+# Install via npm
+npm install -g browseros-cli
 
-# Windows
-irm https://cdn.browseros.com/cli/install.ps1 | iex
+# Or run directly without installing
+npx browseros-cli --help
 ```
